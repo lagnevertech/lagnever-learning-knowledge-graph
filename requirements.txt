@@ -1,0 +1,11 @@
+neo4j>=5.20
+numpy>=1.26
+scikit-learn>=1.4
+rapidfuzz>=3.6
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.6
+openai>=1.30            # production embeddings + grounded extraction
+google-adk[extensions]>=1.0   # authoring-time agents (intent, files, schema proposal + critic)
+python-dotenv>=1.0
+pytest>=8
