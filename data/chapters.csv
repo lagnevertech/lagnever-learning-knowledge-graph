@@ -1,0 +1,21 @@
+chapter_id,name,subject,grade,order
+ch11.sets,Sets,maths,11,1
+ch11.functions,Relations and Functions,maths,11,2
+ch11.trig,Trigonometric Functions,maths,11,3
+ch11.complex,Complex Numbers and Quadratic Equations,maths,11,4
+ch11.inequalities,Linear Inequalities,maths,11,5
+ch11.pnc,Permutations and Combinations,maths,11,6
+ch11.binomial,Binomial Theorem,maths,11,7
+ch11.sequences,Sequences and Series,maths,11,8
+ch11.lines,Straight Lines,maths,11,9
+ch11.conics,Conic Sections,maths,11,10
+ch11.limits,Limits and Derivatives,maths,11,11
+ch11.probability,Probability,maths,11,12
+ch12.matrices,Matrices,maths,12,1
+ch12.determinants,Determinants,maths,12,2
+ch12.continuity,Continuity and Differentiability,maths,12,3
+ch12.aod,Application of Derivatives,maths,12,4
+ch12.integrals,Integrals,maths,12,5
+ch12.diffeq,Differential Equations,maths,12,6
+ch12.vectors,Vector Algebra,maths,12,7
+ch12.probability,Probability (Conditional and Bayes),maths,12,8

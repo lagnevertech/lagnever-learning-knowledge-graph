@@ -1,0 +1,41 @@
+question_id,concept_ids,text,answer,difficulty,exam,trap_misconception_ids
+q.abs.01,c.alg.abs_value,Solve |x - 3| = 5.,x = 8 or x = -2,1,cbse,m.abs.single_root
+q.abs.02,c.alg.abs_value,How many solutions does |2x + 1| = -4 have?,0,1,cbse,m.abs.negative_k
+q.quad.01,c.quad.equation,Solve x^2 - 5x + 6 = 0.,x = 2 or x = 3,1,cbse,m.quad.sign_formula
+q.quad.02,c.quad.equation,Solve 3x^2 = 12x.,x = 0 or x = 4,1,cbse,m.quad.divide_by_x
+q.quad.03,c.quad.discriminant,For which k does x^2 + kx + 9 = 0 have equal roots?,k = 6 or k = -6,2,jee_main,
+q.quad.04,c.quad.vieta,"If alpha and beta are roots of 2x^2 - 7x + 3 = 0, find alpha + beta and alpha*beta.",7/2 and 3/2,2,jee_main,m.quad.vieta_sign
+q.quad.05,c.quad.discriminant,Does x^2 + x + 1 = 0 have roots? Describe them.,Two complex conjugate roots (no real roots),2,cbse,m.disc.complex_means_none
+q.sub.01,c.quad.substitution;c.alg.abs_value,How many real solutions does x^2 - 5|x| + 6 = 0 have?,4 (x = ±2 and ±3),3,jee_main,m.abs.single_root;m.quad.sub_map_back
+q.sub.02,c.quad.substitution;c.alg.abs_value,Find the number of real roots of x^2 + 3|x| + 2 = 0.,0,3,jee_main,m.quad.sub_constraint
+q.sub.03,c.quad.substitution,Solve x^4 - 5x^2 + 4 = 0.,"x = ±1, ±2",3,jee_main,m.quad.sub_map_back
+q.sub.04,c.quad.substitution;c.alg.abs_value,Find the sum of all real roots of x^2 - |x| - 6 = 0.,0,4,jee_main,m.quad.sub_constraint;m.abs.single_root
+q.ineq.01,c.alg.inequalities,Solve -3x + 2 > 11.,x < -3,1,cbse,m.ineq.flip_sign
+q.modineq.01,c.alg.mod_inequalities,Solve |x - 2| > 3.,x < -1 or x > 5,2,jee_main,m.modineq.one_side
+q.modineq.02,c.alg.mod_inequalities,Solve |2x - 1| <= 5.,-2 <= x <= 3,2,cbse,
+q.lim.01,c.lim.trig_standard,Find lim_{x->0} (1 - cos x)/x^2.,1/2,3,jee_main,m.lim.one_minus_cos
+q.lim.02,c.lim.trig_standard,Find lim_{x->0} sin x / (2x).,1/2,2,cbse,m.lim.sinkx
+q.lim.03,c.lim.trig_standard,Find lim_{x->0} sin(5x)/sin(3x).,5/3,3,jee_main,m.lim.sinkx
+q.lim.04,c.lim.algebraic,Find lim_{x->2} (x^2 - 4)/(x - 2).,4,2,cbse,m.lim.plug_in_zero_over_zero
+q.lim.05,c.lim.algebraic,Find lim_{x->1} (x^5 - 1)/(x - 1).,5,2,cbse,
+q.lim.06,c.lim.trig_standard;c.trig.identities,Find lim_{x->0} (1 - cos 2x)/x^2.,2,4,jee_main,m.lim.one_minus_cos
+q.diff.01,c.diff.chain,Differentiate sin(3x^2).,6x cos(3x^2),2,cbse,m.diff.chain_missing
+q.diff.02,c.diff.rules,Differentiate x^2 sin x.,2x sin x + x^2 cos x,2,cbse,m.diff.product_as_product
+q.cont.01,c.cont.differentiability,Is f(x) = |x - 1| differentiable at x = 1?,"No, left and right derivatives are -1 and 1",3,jee_main,m.cont.abs_differentiable
+q.aod.01,c.aod.maxima_minima,Find the minimum value of x^2 - 6x + 11.,2,3,cbse,
+q.int.01,c.int.indefinite,Integrate 3x^2 dx.,x^3 + C,1,cbse,m.int.constant
+q.int.02,c.int.substitution,Integrate 2x cos(x^2) dx.,sin(x^2) + C,2,cbse,
+q.int.03,c.int.definite;c.int.substitution,Evaluate the integral of 2x(x^2 + 1)^3 from 0 to 1.,15/4,3,jee_main,m.int.sub_limits
+q.int.04,c.int.parts,Integrate x e^x dx.,(x - 1) e^x + C,3,cbse,m.int.parts_order
+q.pnc.01,c.pnc.combinations,In how many ways can a team of 3 be chosen from 8 students?,56,2,cbse,m.pnc.order_matters
+q.pnc.02,c.pnc.permutations,In how many ways can 3 students be seated in a row of 8 chairs?,336,2,cbse,
+q.binom.01,c.binom.general_term,Find the term independent of x in (x + 1/x)^6.,20,3,jee_main,m.binom.term_index
+q.prob.01,c.prob.conditional,"If P(A) = 0.5, P(B) = 0.4 and P(A and B) = 0.2, are A and B independent?",Yes,2,cbse,m.prob.independent_vs_exclusive
+q.prob.02,c.prob.bayes,"A test is 90% accurate for a disease affecting 1% of people. If someone tests positive, roughly what is the chance they have it?",About 8.3%,4,jee_main,m.prob.bayes_reverse
+q.mat.01,c.mat.basics,"If A = [[1,2],[0,1]] and B = [[1,0],[3,1]], is AB = BA?",No,2,cbse,m.mat.commute
+q.det.01,c.det.inverse,"Does [[2,4],[1,2]] have an inverse?","No, its determinant is 0",2,cbse,m.det.inverse_zero
+q.vec.01,c.vec.dot,"Find a.b for a = (1,2,2) and b = (2,0,1).",4,1,cbse,m.vec.dot_vector
+q.trig.01,c.trig.equations,Find the general solution of sin x = 1/2.,x = n pi + (-1)^n pi/6,3,jee_main,m.trig.general_solution
+q.seq.01,c.seq.gp,Find the sum to infinity of 3 + 1 + 1/3 + ...,9/2,2,cbse,m.seq.gp_infinite
+q.fn.01,c.fn.functions,Find the domain of sqrt(4 - x^2).,-2 <= x <= 2,2,cbse,m.fn.domain_sqrt
+q.de.01,c.de.linear,Solve dy/dx + y = e^x.,y = e^x/2 + C e^(-x),4,jee_main,

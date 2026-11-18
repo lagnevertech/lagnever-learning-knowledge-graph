@@ -1,0 +1,31 @@
+misconception_id,concept_id,description,correction,spoken_hint,severity
+m.abs.single_root,c.alg.abs_value,"Solving |x| = k (k > 0) and writing only x = k, dropping x = -k.","|x| = k with k > 0 always gives two values, x = k and x = -k.","Careful here: mod x equals k gives two answers, plus k and minus k.",3
+m.abs.negative_k,c.alg.abs_value,"Writing solutions for |x| = k when k is negative.","|x| is never negative, so |x| = k with k < 0 has no solution.","Pause: can a distance ever be negative?",2
+m.quad.sub_constraint,c.quad.substitution,"After putting t = |x| or t = x^2, keeping a negative value of t.","t = |x| and t = x^2 must satisfy t >= 0; reject negative roots before mapping back.","Remember t is mod x, so t can't be negative. Check each root.",3
+m.quad.sub_map_back,c.quad.substitution,"Stopping at the values of t and reporting them as values of x.","Every valid t must be mapped back to x, which can double the number of solutions.","You've found t. What does each t mean for x?",3
+m.quad.divide_by_x,c.quad.equation,"Dividing both sides by x and losing the root x = 0.","Factor out x instead of dividing, so x = 0 stays as a root.","Before dividing by x, ask: could x be zero?",2
+m.quad.sign_formula,c.quad.equation,"Using +b instead of -b in the quadratic formula.","x = (-b ± sqrt(b^2 - 4ac)) / 2a; the b term carries a minus sign.","Check the sign in front of b in the formula.",2
+m.quad.vieta_sign,c.quad.vieta,"Taking the sum of roots as b/a instead of -b/a.","Sum of roots = -b/a, product = c/a.","Sum of roots has a minus sign: minus b over a.",2
+m.disc.complex_means_none,c.quad.discriminant,"Saying a quadratic with D < 0 has no roots at all.","D < 0 means no real roots; there are two complex conjugate roots.","No real roots isn't the same as no roots.",2
+m.ineq.flip_sign,c.alg.inequalities,"Forgetting to reverse the inequality after multiplying by a negative number.","Multiplying or dividing by a negative number reverses the inequality sign.","You just multiplied by a negative. What happens to the sign?",3
+m.modineq.one_side,c.alg.mod_inequalities,"Solving |x - a| > r as only x - a > r.","|x - a| > r gives x - a > r or x - a < -r: two rays.","Greater than with mod opens both ways.",3
+m.lim.degrees,c.lim.trig_standard,"Using sin x / x -> 1 when x is in degrees.","The standard limits hold only for x in radians.","Is the angle in radians? The standard limit needs radians.",2
+m.lim.one_minus_cos,c.lim.trig_standard,"Treating lim (1 - cos x)/x^2 as 1 instead of 1/2.","1 - cos x = 2 sin^2(x/2), which gives the limit 1/2.","Rewrite one minus cos x using the half-angle identity first.",3
+m.lim.sinkx,c.lim.trig_standard,"Treating sin x / (2x) as 1 instead of 1/2.","sin(kx)/x -> k and sin x/(kx) -> 1/k; match the argument with the denominator.","Does the denominator match the angle inside sin?",3
+m.lim.plug_in_zero_over_zero,c.lim.algebraic,"Concluding a 0/0 limit does not exist.","0/0 is indeterminate; simplify by factorising or rationalising first.","Zero over zero is a signal to simplify, not a final answer.",2
+m.diff.chain_missing,c.diff.chain,"Differentiating sin(3x) as cos(3x), dropping the inner derivative.","Multiply by the derivative of the inner function: d/dx sin(3x) = 3 cos(3x).","Don't forget the derivative of the inside.",3
+m.diff.product_as_product,c.diff.rules,"Writing (uv)' = u'v'.","(uv)' = u'v + uv'.","Product rule has two terms.",2
+m.cont.abs_differentiable,c.cont.differentiability,"Assuming |x| is differentiable at 0 because it is continuous there.","Continuity does not imply differentiability; |x| has a corner at 0.","Continuous yes, but is there a corner?",2
+m.int.constant,c.int.indefinite,"Leaving out the constant of integration.","Indefinite integrals always include + C.","What about the constant?",1
+m.int.sub_limits,c.int.definite,"Keeping the old x-limits after substituting u = g(x) in a definite integral.","Change the limits to u-values or substitute back before evaluating.","After substituting, are the limits still in x?",2
+m.int.parts_order,c.int.parts,"Choosing u and dv badly so the new integral is harder.","Use ILATE to choose u: inverse trig, log, algebraic, trig, exponential.","Try ILATE to pick u.",2
+m.pnc.order_matters,c.pnc.combinations,"Using permutations when the order of selection does not matter.","Selections ignore order (nCr); arrangements use order (nPr).","Does the order matter here?",3
+m.binom.term_index,c.binom.general_term,"Taking the rth term as nCr a^(n-r) b^r instead of the (r+1)th.","T(r+1) = nCr a^(n-r) b^r; the rth term uses r - 1.","Check the index: the general term is T r plus one.",2
+m.prob.independent_vs_exclusive,c.prob.conditional,"Treating mutually exclusive events as independent.","Mutually exclusive events with nonzero probability are never independent.","Can both happen together? If not, they can't be independent.",3
+m.prob.bayes_reverse,c.prob.bayes,"Confusing P(A|B) with P(B|A).","Use Bayes: P(A|B) = P(B|A) P(A) / P(B).","Which way round is the condition?",3
+m.mat.commute,c.mat.basics,"Assuming AB = BA for matrices.","Matrix multiplication is not commutative in general.","Can you swap the order in matrix multiplication?",2
+m.det.inverse_zero,c.det.inverse,"Finding an inverse when the determinant is zero.","A^(-1) exists only when |A| is not 0.","Check the determinant first.",2
+m.vec.dot_vector,c.vec.dot,"Writing the dot product as a vector.","a.b is a scalar.","Is a dot b a number or a vector?",1
+m.trig.general_solution,c.trig.equations,"Giving only the principal solution instead of the general solution.","Use x = n pi + (-1)^n a for sin x = sin a.","The question wants all solutions, not just one angle.",2
+m.seq.gp_infinite,c.seq.gp,"Using a/(1 - r) when |r| >= 1.","An infinite GP sums to a/(1 - r) only when |r| < 1.","Is the common ratio between minus one and one?",2
+m.fn.domain_sqrt,c.fn.functions,"Ignoring that sqrt(f(x)) needs f(x) >= 0 when finding a domain.","Expressions under even roots must be non-negative; denominators must be nonzero.","What must be true under the square root?",2

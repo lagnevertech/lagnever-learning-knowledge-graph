@@ -1,0 +1,74 @@
+concept_id,name,chapter_id,description,difficulty,jee_weight,cbse_weight
+c.sets.basics,Sets and set notation,ch11.sets,"Describing collections with roster and set-builder form, subsets and the empty set.",1,0.2,0.4
+c.sets.operations,Union intersection and complement,ch11.sets,"Combining sets with union, intersection, difference and complement; Venn diagrams.",1,0.3,0.5
+c.alg.linear_eq,Solving linear equations,ch11.inequalities,"Isolating the variable in ax + b = c using inverse operations.",1,0.2,0.3
+c.alg.factorising,Factorising polynomials,ch11.complex,"Writing a polynomial as a product, including splitting the middle term of a quadratic.",2,0.4,0.4
+c.alg.abs_value,Absolute value (modulus),ch11.inequalities,"|x| is the distance of x from 0; |x| = k with k > 0 gives x = k or x = -k.",2,0.6,0.4
+c.alg.inequalities,Linear inequalities,ch11.inequalities,"Solving inequalities and flipping the sign when multiplying or dividing by a negative number.",2,0.4,0.4
+c.alg.mod_inequalities,Inequalities with modulus,ch11.inequalities,"|x - a| < r means a - r < x < a + r; |x - a| > r splits into two rays.",3,0.6,0.3
+c.fn.relations,Relations,ch11.functions,"Ordered pairs, Cartesian products and relations between sets.",1,0.3,0.4
+c.fn.functions,Functions domain and range,ch11.functions,"A function assigns exactly one output to each input; finding domain and range.",2,0.7,0.6
+c.fn.composition,Composition and inverse functions,ch12.continuity,"Building f(g(x)) and finding inverses of one-one onto functions.",3,0.6,0.5
+c.fn.graphs,Graphs of standard functions,ch11.functions,"Shapes of linear, quadratic, modulus, signum and greatest integer functions.",2,0.6,0.4
+c.quad.equation,Quadratic equations,ch11.complex,"Solving ax^2 + bx + c = 0 by factorising or the quadratic formula.",2,0.8,0.6
+c.quad.discriminant,Discriminant and nature of roots,ch11.complex,"D = b^2 - 4ac decides whether roots are real and distinct, equal, or complex.",2,0.8,0.5
+c.quad.vieta,Sum and product of roots,ch11.complex,"For ax^2 + bx + c = 0, sum of roots = -b/a and product = c/a.",3,0.8,0.4
+c.quad.substitution,Equations reducible to quadratic,ch11.complex,"Substituting t = |x|, t = x^2 or t = a^x to turn an equation into a quadratic, then mapping back with the constraint on t.",3,0.9,0.3
+c.complex.basics,Complex numbers and iota,ch11.complex,"i^2 = -1; real and imaginary parts; algebra of complex numbers.",2,0.7,0.6
+c.complex.modulus_arg,Modulus and argument,ch11.complex,"|z| as distance from origin and arg z as angle; polar form.",3,0.8,0.5
+c.complex.conjugate,Conjugate of a complex number,ch11.complex,"z-bar reflects z in the real axis; z times z-bar = |z|^2.",2,0.6,0.5
+c.trig.ratios,Trigonometric ratios,ch11.trig,"sin, cos, tan of an angle and their values at standard angles.",1,0.5,0.6
+c.trig.radian,Radian measure,ch11.trig,"Measuring angles in radians; pi radians = 180 degrees.",1,0.4,0.5
+c.trig.identities,Trigonometric identities,ch11.trig,"sin^2 x + cos^2 x = 1, compound angle and double angle formulas.",3,0.8,0.6
+c.trig.equations,Trigonometric equations,ch11.trig,"General solutions such as sin x = sin a giving x = n pi + (-1)^n a.",4,0.7,0.4
+c.seq.ap,Arithmetic progressions,ch11.sequences,"nth term a + (n-1)d and sum n/2 (2a + (n-1)d).",2,0.6,0.6
+c.seq.gp,Geometric progressions,ch11.sequences,"nth term ar^(n-1), sum of n terms and of an infinite GP when |r| < 1.",3,0.7,0.6
+c.seq.am_gm,AM-GM inequality,ch11.sequences,"For positive numbers the arithmetic mean is at least the geometric mean.",4,0.6,0.2
+c.pnc.counting,Fundamental principle of counting,ch11.pnc,"Multiplying choices across independent stages.",1,0.6,0.5
+c.pnc.factorial,Factorial notation,ch11.pnc,"n! = n(n-1)...1 and 0! = 1.",1,0.4,0.4
+c.pnc.permutations,Permutations,ch11.pnc,"Ordered arrangements nPr = n!/(n-r)!, with and without repetition.",3,0.7,0.5
+c.pnc.combinations,Combinations,ch11.pnc,"Unordered selections nCr = n!/(r!(n-r)!).",3,0.8,0.5
+c.binom.theorem,Binomial theorem,ch11.binomial,"Expansion of (a + b)^n using nCr coefficients.",3,0.8,0.5
+c.binom.general_term,General term and middle term,ch11.binomial,"T(r+1) = nCr a^(n-r) b^r; finding a specific term or the term independent of x.",4,0.8,0.4
+c.lines.slope,Slope of a line,ch11.lines,"Slope as rise over run, tan of the inclination; parallel and perpendicular lines.",1,0.5,0.5
+c.lines.forms,Equations of a straight line,ch11.lines,"Point-slope, slope-intercept, two-point, intercept and normal forms.",2,0.6,0.5
+c.lines.distance,Distance of a point from a line,ch11.lines,"|ax1 + by1 + c| / sqrt(a^2 + b^2).",3,0.6,0.4
+c.coord.distance,Distance and section formula,ch11.lines,"Distance between two points and the point dividing a segment in a ratio.",1,0.5,0.5
+c.conics.circle,Circle,ch11.conics,"(x - h)^2 + (y - k)^2 = r^2; centre and radius from the general form.",2,0.7,0.5
+c.conics.parabola,Parabola,ch11.conics,"y^2 = 4ax: focus, directrix and latus rectum.",3,0.7,0.5
+c.conics.ellipse,Ellipse,ch11.conics,"x^2/a^2 + y^2/b^2 = 1 with eccentricity e < 1.",4,0.7,0.4
+c.conics.hyperbola,Hyperbola,ch11.conics,"x^2/a^2 - y^2/b^2 = 1 with eccentricity e > 1.",4,0.6,0.4
+c.lim.intro,Idea of a limit,ch11.limits,"The value f(x) approaches as x approaches a, from the left and the right.",2,0.7,0.6
+c.lim.algebraic,Algebraic limits,ch11.limits,"Factorising or rationalising to remove a 0/0 form; lim (x^n - a^n)/(x - a) = n a^(n-1).",3,0.8,0.6
+c.lim.trig_standard,Standard trigonometric limits,ch11.limits,"lim sin x / x = 1 and lim (1 - cos x)/x^2 = 1/2 as x -> 0, with x in radians.",3,0.9,0.5
+c.lim.lhopital,L'Hopital's rule,ch12.continuity,"For 0/0 or infinity/infinity forms, compare the limit of f'/g'.",4,0.7,0.1
+c.diff.first_principles,Derivative from first principles,ch11.limits,"f'(x) = lim (f(x + h) - f(x))/h.",3,0.6,0.5
+c.diff.rules,Differentiation rules,ch11.limits,"Sum, product and quotient rules; derivatives of x^n, sin x, cos x.",2,0.8,0.7
+c.diff.chain,Chain rule,ch12.continuity,"d/dx f(g(x)) = f'(g(x)) g'(x).",3,0.9,0.7
+c.diff.implicit,Implicit and parametric differentiation,ch12.continuity,"Differentiating relations like x^2 + y^2 = 1 and curves given by x(t), y(t).",3,0.7,0.6
+c.cont.continuity,Continuity,ch12.continuity,"f is continuous at a when the limit equals f(a); checking piecewise functions.",3,0.7,0.6
+c.cont.differentiability,Differentiability,ch12.continuity,"Left and right derivatives must match; corners like |x| at 0 are not differentiable.",4,0.7,0.5
+c.aod.monotonic,Increasing and decreasing functions,ch12.aod,"Sign of f'(x) tells where f increases or decreases.",3,0.8,0.6
+c.aod.maxima_minima,Maxima and minima,ch12.aod,"Critical points, first and second derivative tests, applied optimisation.",4,0.9,0.7
+c.aod.tangents,Tangents and normals,ch12.aod,"Slope of tangent = f'(x0); normal is perpendicular to it.",3,0.6,0.5
+c.int.indefinite,Indefinite integrals,ch12.integrals,"Antiderivatives and the constant of integration.",2,0.8,0.7
+c.int.substitution,Integration by substitution,ch12.integrals,"Choosing u = g(x) so that du appears in the integrand.",3,0.9,0.7
+c.int.parts,Integration by parts,ch12.integrals,"Integral of u dv = uv - integral of v du; ILATE ordering.",4,0.8,0.7
+c.int.partial_fractions,Partial fractions,ch12.integrals,"Splitting rational functions into simpler fractions before integrating.",4,0.7,0.5
+c.int.definite,Definite integrals,ch12.integrals,"Fundamental theorem of calculus and properties of definite integrals.",3,0.9,0.7
+c.int.area,Area under curves,ch12.integrals,"Area between a curve and an axis or between two curves.",4,0.7,0.6
+c.de.formation,Order and degree of differential equations,ch12.diffeq,"Identifying order and degree; forming a DE from a family of curves.",2,0.5,0.5
+c.de.separable,Variable separable equations,ch12.diffeq,"Rewriting as f(y) dy = g(x) dx and integrating both sides.",3,0.7,0.6
+c.de.linear,Linear first-order equations,ch12.diffeq,"dy/dx + P y = Q solved with integrating factor e^(integral P dx).",4,0.7,0.6
+c.mat.basics,Matrices and operations,ch12.matrices,"Order, addition, scalar and matrix multiplication; AB need not equal BA.",2,0.6,0.6
+c.mat.transpose,Transpose symmetric and skew-symmetric matrices,ch12.matrices,"(AB)^T = B^T A^T; every square matrix is a sum of symmetric and skew parts.",2,0.5,0.5
+c.det.evaluate,Evaluating determinants,ch12.determinants,"Expanding 2x2 and 3x3 determinants along a row or column; properties.",2,0.7,0.6
+c.det.inverse,Inverse of a matrix,ch12.determinants,"A^(-1) = adj(A)/|A|, defined only when |A| is not 0.",3,0.7,0.6
+c.det.linear_systems,Solving linear systems with matrices,ch12.determinants,"AX = B, consistency and the solution X = A^(-1) B.",3,0.6,0.6
+c.vec.basics,Vectors and components,ch12.vectors,"Magnitude, direction, unit vectors and position vectors.",2,0.6,0.6
+c.vec.dot,Scalar (dot) product,ch12.vectors,"a.b = |a||b| cos theta; projection and perpendicularity.",3,0.7,0.6
+c.vec.cross,Vector (cross) product,ch12.vectors,"|a x b| = |a||b| sin theta, perpendicular to both; area of a parallelogram.",3,0.7,0.6
+c.prob.basics,Classical probability,ch11.probability,"P(E) = favourable outcomes / total equally likely outcomes; sample spaces.",2,0.7,0.6
+c.prob.conditional,Conditional probability,ch12.probability,"P(A|B) = P(A and B) / P(B); multiplication rule and independence.",3,0.8,0.6
+c.prob.bayes,Bayes' theorem,ch12.probability,"Reversing conditional probabilities using total probability.",4,0.8,0.6
+c.prob.binomial_dist,Binomial distribution,ch12.probability,"P(X = r) = nCr p^r q^(n-r) for independent trials.",4,0.7,0.4
