@@ -1,0 +1,8 @@
+{
+ "doc.modulus_and_substitution": ["c.alg.abs_value", "c.quad.substitution", "c.quad.equation", "m.abs.single_root", "m.abs.negative_k", "m.quad.sub_map_back", "m.quad.sub_constraint"],
+ "doc.standard_limits": ["c.lim.trig_standard", "c.lim.algebraic", "c.trig.radian", "c.trig.identities", "m.lim.degrees", "m.lim.one_minus_cos", "m.lim.sinkx", "m.lim.plug_in_zero_over_zero"],
+ "doc.chain_rule_and_differentiability": ["c.diff.chain", "c.diff.rules", "c.cont.continuity", "c.cont.differentiability", "c.diff.implicit", "m.diff.chain_missing", "m.diff.product_as_product", "m.cont.abs_differentiable"],
+ "doc.integration_techniques": ["c.int.indefinite", "c.int.substitution", "c.int.definite", "c.int.parts", "c.int.partial_fractions", "c.de.linear", "c.alg.factorising", "m.int.constant", "m.int.sub_limits", "m.int.parts_order"],
+ "doc.counting_and_probability": ["c.pnc.combinations", "c.pnc.permutations", "c.prob.basics", "c.prob.conditional", "c.prob.bayes", "m.pnc.order_matters", "m.prob.independent_vs_exclusive", "m.prob.bayes_reverse"],
+ "doc.quadratic_roots": ["c.quad.equation", "c.quad.discriminant", "c.quad.vieta", "c.alg.factorising", "m.quad.sign_formula", "m.disc.complex_means_none", "m.quad.vieta_sign", "m.quad.divide_by_x"]
+}

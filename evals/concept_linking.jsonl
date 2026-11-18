@@ -1,0 +1,40 @@
+{"q": "how many real solutions does x square minus five mod x plus six equal to zero have", "expect": "c.quad.substitution"}
+{"q": "mod of x minus three equals five, what is x", "expect": "c.alg.abs_value"}
+{"q": "find the limit of one minus cos x by x square as x tends to zero", "expect": "c.lim.trig_standard"}
+{"q": "limit sin x by two x when x goes to zero", "expect": "c.lim.trig_standard"}
+{"q": "x square minus four by x minus two limit at two", "expect": "c.lim.algebraic"}
+{"q": "differentiate sin of three x square", "expect": "c.diff.chain"}
+{"q": "what is the derivative of x square sin x", "expect": "c.diff.rules"}
+{"q": "is mod x minus one differentiable at one", "expect": "c.cont.differentiability"}
+{"q": "integrate two x cos x square dx", "expect": "c.int.substitution"}
+{"q": "how do I integrate x into e to the power x", "expect": "c.int.parts"}
+{"q": "in how many ways can we choose three students out of eight", "expect": "c.pnc.combinations"}
+{"q": "how many ways to arrange three people in eight chairs in a row", "expect": "c.pnc.permutations"}
+{"q": "find the term independent of x in x plus one by x whole power six", "expect": "c.binom.general_term"}
+{"q": "a test is ninety percent accurate, if positive what is the chance of disease", "expect": "c.prob.bayes"}
+{"q": "are A and B independent if P of A and B is point two", "expect": "c.prob.conditional"}
+{"q": "for what value of k will the equation have equal roots", "expect": "c.quad.discriminant"}
+{"q": "sum and product of roots of two x square minus seven x plus three", "expect": "c.quad.vieta"}
+{"q": "solve x to the four minus five x square plus four equals zero", "expect": "c.quad.substitution"}
+{"q": "minus three x plus two greater than eleven solve", "expect": "c.alg.inequalities"}
+{"q": "solve mod x minus two greater than three", "expect": "c.alg.mod_inequalities"}
+{"q": "general solution of sin x equals half", "expect": "c.trig.equations"}
+{"q": "sum to infinity of three plus one plus one third", "expect": "c.seq.gp"}
+{"q": "domain of root of four minus x square", "expect": "c.fn.functions"}
+{"q": "solve dy by dx plus y equals e to the x", "expect": "c.de.linear"}
+{"q": "does this two by two matrix have an inverse, determinant is zero", "expect": "c.det.inverse"}
+{"q": "dot product of one two two and two zero one", "expect": "c.vec.dot"}
+{"q": "minimum value of x square minus six x plus eleven", "expect": "c.aod.maxima_minima"}
+{"q": "equation of the tangent to the curve at a point", "expect": "c.aod.tangents"}
+{"q": "area between the curve and the x axis", "expect": "c.int.area"}
+{"q": "find the centre and radius of the circle", "expect": "c.conics.circle"}
+{"q": "distance of a point from a line formula", "expect": "c.lines.distance"}
+{"q": "nth term of an arithmetic progression", "expect": "c.seq.ap"}
+{"q": "what is i square in complex numbers", "expect": "c.complex.basics"}
+{"q": "find modulus and argument of z", "expect": "c.complex.modulus_arg"}
+{"q": "is AB equal to BA for these matrices", "expect": "c.mat.basics"}
+{"q": "probability of getting a sum of seven with two dice", "expect": "c.prob.basics"}
+{"q": "expand a plus b whole power five", "expect": "c.binom.theorem"}
+{"q": "solve the separable differential equation dy by dx equals x y", "expect": "c.de.separable"}
+{"q": "where is the function increasing and decreasing", "expect": "c.aod.monotonic"}
+{"q": "find dy by dx if x square plus y square equals one", "expect": "c.diff.implicit"}

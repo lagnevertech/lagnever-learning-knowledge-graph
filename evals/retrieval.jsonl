@@ -1,0 +1,14 @@
+{"q": "why do I get two answers for mod x equals five", "concept": "c.alg.abs_value", "expect_doc": "doc.modulus_and_substitution"}
+{"q": "I got t equals two and three, is that the answer", "concept": "c.quad.substitution", "expect_doc": "doc.modulus_and_substitution"}
+{"q": "why is one minus cos x over x squared equal to half", "concept": "c.lim.trig_standard", "expect_doc": "doc.standard_limits"}
+{"q": "does sin x by x work in degrees", "concept": "c.lim.trig_standard", "expect_doc": "doc.standard_limits"}
+{"q": "I forgot to multiply by the inside derivative", "concept": "c.diff.chain", "expect_doc": "doc.chain_rule_and_differentiability"}
+{"q": "is mod x differentiable at zero", "concept": "c.cont.differentiability", "expect_doc": "doc.chain_rule_and_differentiability"}
+{"q": "which one should I take as u in integration by parts", "concept": "c.int.parts", "expect_doc": "doc.integration_techniques"}
+{"q": "do I change the limits after substitution", "concept": "c.int.definite", "expect_doc": "doc.integration_techniques"}
+{"q": "should I use permutation or combination here", "concept": "c.pnc.combinations", "expect_doc": "doc.counting_and_probability"}
+{"q": "difference between independent and mutually exclusive", "concept": "c.prob.conditional", "expect_doc": "doc.counting_and_probability"}
+{"q": "positive test but low chance of disease, why", "concept": "c.prob.bayes", "expect_doc": "doc.counting_and_probability"}
+{"q": "can I divide both sides by x", "concept": "c.quad.equation", "expect_doc": "doc.quadratic_roots"}
+{"q": "if discriminant is negative are there no roots", "concept": "c.quad.discriminant", "expect_doc": "doc.quadratic_roots"}
+{"q": "why is the sum of roots minus b by a", "concept": "c.quad.vieta", "expect_doc": "doc.quadratic_roots"}

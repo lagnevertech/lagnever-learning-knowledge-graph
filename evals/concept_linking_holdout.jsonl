@@ -1,0 +1,20 @@
+{"q": "find the value of x if mod of two x minus one equals seven", "expect": "c.alg.abs_value"}
+{"q": "how many roots does x square plus four mod x plus three equals zero have", "expect": "c.quad.substitution"}
+{"q": "limit of sin four x by x as x tends to zero", "expect": "c.lim.trig_standard"}
+{"q": "limit of x cube minus eight by x minus two as x tends to two", "expect": "c.lim.algebraic"}
+{"q": "derivative of cos of five x", "expect": "c.diff.chain"}
+{"q": "integrate log x dx", "expect": "c.int.parts"}
+{"q": "evaluate integral of x from zero to two", "expect": "c.int.definite"}
+{"q": "how many committees of four can be formed from ten people", "expect": "c.pnc.combinations"}
+{"q": "coefficient of x cube in the expansion of one plus x whole power seven", "expect": "c.binom.general_term"}
+{"q": "if roots of the quadratic are real and distinct what is the condition on k", "expect": "c.quad.discriminant"}
+{"q": "find the sum of first twenty terms of the AP five, eight, eleven", "expect": "c.seq.ap"}
+{"q": "find the slope of the line joining two points", "expect": "c.lines.slope"}
+{"q": "find the focus and directrix of y square equals eight x", "expect": "c.conics.parabola"}
+{"q": "find the determinant of this three by three matrix", "expect": "c.det.evaluate"}
+{"q": "find the cross product of two vectors", "expect": "c.vec.cross"}
+{"q": "probability that both balls drawn are red given the first is red", "expect": "c.prob.conditional"}
+{"q": "is the function continuous at x equal to two", "expect": "c.cont.continuity"}
+{"q": "find the maximum area of a rectangle with perimeter twenty", "expect": "c.aod.maxima_minima"}
+{"q": "find the order and degree of this differential equation", "expect": "c.de.formation"}
+{"q": "write z equals one plus i in polar form", "expect": "c.complex.modulus_arg"}
